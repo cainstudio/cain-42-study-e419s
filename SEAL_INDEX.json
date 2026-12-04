@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e419s-memory-scaling-law-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e419s-memory-scaling-law-2026-11-27/",
+   "decision_id": "fd_f35c1134e46b4037a74f74f4",
+   "ip_flagged": 0,
+   "merkle_root": "a2ceee7fc85594a3827edc617f987ab4d6bd35778883ae6ebc0895ea7e46b556",
+   "seal_label": "OMEGA-000000577",
+   "seal_number": 577,
+   "sealed_at": "2026-11-27T15:05:49Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e419s_offline.py: exit 0 \u00b7 37/37 checks passed"
+  }
+ }
+}
